@@ -7,7 +7,7 @@ BOT_TOKEN = os.getenv("BOT_TOKEN")
 CHAT_ID = os.getenv("CHAT_ID")
 
 CHANNELS = [
-    "https://www.youtube.com/feeds/videos.xml?channel_id=UCGTgubM1xjLuM9e8rV1V6YQ"
+    "https://www.youtube.com/feeds/videos.xml?channel_id=UCM3vJxmuJJkk1r0yzFI9eZg"
 ]
 
 ultimo_video = None
